@@ -1,0 +1,14 @@
+{
+  "profiles": [
+    {
+      "id": "my_url_safety_model",
+      "display_name": "我的 URL 安全模型",
+      "provider": "custom",
+      "base_url": "https://your-model-host.example.com/v1",
+      "model_id": "url-safety-ft",
+      "api_key": "put-your-local-api-key-here",
+      "recommended": false,
+      "recommendation_reason": "用户本机自定义模型，支持 OpenAI-compatible chat completions 接口。"
+    }
+  ]
+}

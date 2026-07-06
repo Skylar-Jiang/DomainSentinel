@@ -1,0 +1,84 @@
+{
+  "domains": [
+    {
+      "domain": "github.com",
+      "category": "developer_platform",
+      "trust_level": "high",
+      "source": "project_seed",
+      "notes": "Common trusted developer platform for MVP demo allowlist.",
+      "match_type": "base_domain"
+    },
+    {
+      "domain": "google.com",
+      "category": "search",
+      "trust_level": "high",
+      "source": "project_seed",
+      "notes": "Common trusted search and account provider.",
+      "match_type": "base_domain"
+    },
+    {
+      "domain": "microsoft.com",
+      "category": "enterprise",
+      "trust_level": "high",
+      "source": "project_seed",
+      "notes": "Common trusted enterprise software provider.",
+      "match_type": "base_domain"
+    },
+    {
+      "domain": "openai.com",
+      "category": "ai_platform",
+      "trust_level": "high",
+      "source": "project_seed",
+      "notes": "Common trusted AI platform provider.",
+      "match_type": "base_domain"
+    },
+    {
+      "domain": "baidu.com",
+      "category": "search",
+      "trust_level": "high",
+      "source": "project_seed",
+      "notes": "Common trusted Chinese search platform.",
+      "match_type": "base_domain"
+    },
+    {
+      "domain": "qq.com",
+      "category": "communication",
+      "trust_level": "high",
+      "source": "project_seed",
+      "notes": "Common trusted Tencent communication domain.",
+      "match_type": "base_domain"
+    },
+    {
+      "domain": "aliyun.com",
+      "category": "cloud",
+      "trust_level": "high",
+      "source": "project_seed",
+      "notes": "Common trusted cloud service provider.",
+      "match_type": "base_domain"
+    },
+    {
+      "domain": "taobao.com",
+      "category": "ecommerce",
+      "trust_level": "high",
+      "source": "project_seed",
+      "notes": "Common trusted ecommerce platform.",
+      "match_type": "base_domain"
+    },
+    {
+      "domain": "bilibili.com",
+      "category": "media",
+      "trust_level": "high",
+      "source": "project_seed",
+      "notes": "Common trusted video and community platform.",
+      "match_type": "base_domain"
+    },
+    {
+      "domain": "zhihu.com",
+      "category": "community",
+      "trust_level": "high",
+      "source": "project_seed",
+      "notes": "Common trusted knowledge community platform.",
+      "match_type": "base_domain"
+    }
+  ]
+}
